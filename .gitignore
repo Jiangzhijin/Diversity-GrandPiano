@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+run-data/
+.idea/
+*.iml
+*.app/
+__pycache__/
+.DS_Store

@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["WWW", "RNR", "WWW"], "key": {"W": {"item": "minecraft:black_wool"}, "R": {"item": "minecraft:redstone"}, "N": {"item": "minecraft:note_block"}}, "result": {"id": "grandpiano:speaker", "count": 1}}

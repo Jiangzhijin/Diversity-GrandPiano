@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "grandpiano:block/piano",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "grandpiano:block/piano",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "grandpiano:block/piano",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "grandpiano:block/piano",
+      "y": 270
+    }
+  }
+}
